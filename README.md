@@ -1,7 +1,5 @@
 # MOS 6502 – an 8-bit processor in Magic
 
-*December 2025*
-
 <img src="images/layout.webp" alt="Full processor layout in Magic" width="720" />
 
 A simplified version of the MOS 6502 8-bit microprocessor built entirely from scratch for the Introduction to VLSI System Design class at Yale, implementing a subset of its instructions. The 6502 is a classic CPU that powered popular early systems such as the Apple II and NES.
@@ -17,3 +15,7 @@ A simplified version of the MOS 6502 8-bit microprocessor built entirely from sc
 ## License
 
 This project is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+---
+
+*December 2025*

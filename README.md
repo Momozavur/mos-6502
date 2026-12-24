@@ -2,7 +2,7 @@
 
 <img src="images/layout.webp" alt="Full processor layout in Magic" width="720" />
 
-A simplified version of the MOS 6502 8-bit microprocessor built entirely from scratch at Yale for the Introduction to VLSI System Design class, implementing a subset of its instructions. The 6502 is a classic CPU that powered popular early systems such as the Apple II and NES.
+A simplified version of the MOS 6502 8-bit microprocessor built entirely from scratch for the Introduction to VLSI System Design class at Yale, implementing a subset of its instructions. The 6502 is a classic CPU that powered popular early systems such as the Apple II and NES.
 
 **→ [Watch the project video (in Bulgarian)](https://www.instagram.com/reel/DZ9Pqk6xjtP)**
 
